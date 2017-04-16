@@ -1,3 +1,3 @@
 Current app look
 
-![](https://drive.google.com/open?id=0B4UOpiqmn4EeYjVwWm5tam5CY3c)
+![](https://vk.com/id3114602?z=photo3114602_456239028%2Fphotos3114602)
